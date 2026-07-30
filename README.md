@@ -1,5 +1,7 @@
-# Simple Notes App for TWS Community
+
 This is a simple notes app built with React and Django.
+#Simple THree -tier App Deployment
+A project with mentor Trainwithshubham
 
 ## Requirements
 1. Python 3.9
