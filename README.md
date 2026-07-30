@@ -1,6 +1,6 @@
 
-This is a simple notes app built with React and Django.
-#Simple THree -tier App Deployment
+This is a simple notes app deployed with Django,MySQL,Nginx
+#Simple Three-Tier App Deployment
 A project with mentor Trainwithshubham
 
 ## Requirements
